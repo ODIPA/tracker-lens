@@ -1,0 +1,11 @@
+{
+  "name": "tracker-lens",
+  "version": "1.0.0",
+  "description": "Identify and map third-party trackers on a webpage",
+  "main": "tracker_lens.js",
+  "bin": { "tracker-lens": "./tracker_lens.js" },
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
